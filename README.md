@@ -1,13 +1,13 @@
-# The Agodi Grand Hotel & Spa 🏨✨
+# The Agodi Grand Hotel & Spa 
 
 A breathtaking, ultra-premium frontend web application built for a fictional 5-star luxury hotel and resort located in Ibadan, Nigeria. Designed with a focus on modern web aesthetics, soft UI principles, and fluid micro-interactions to deliver a truly high-end digital experience.
 
-## 🚀 Live Demo
-*(You can add your Vercel or Netlify deployment link here once deployed)*
+## Live Demo
+*https://theagodi.vercel.app/*
 
 ---
 
-## 🎨 Design Philosophy
+## Design Philosophy
 "Where Ibadan Finds Its Finest Rest." 
 This project moves away from rigid, boxy web design and embraces a **Soft UI** approach:
 - **Rounded Geometry:** Extensive use of `rounded-2xl` and `rounded-full` to soften edges.
@@ -17,7 +17,7 @@ This project moves away from rigid, boxy web design and embraces a **Soft UI** a
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Framework:** React 19 + Vite
 - **Styling:** Tailwind CSS (Vanilla)
 - **Routing:** React Router v7
@@ -27,7 +27,7 @@ This project moves away from rigid, boxy web design and embraces a **Soft UI** a
 
 ---
 
-## ✨ Key Features
+## Key Features
 - **Dynamic Price Calculator:** A real-time reservation calculator that computes total costs based on selected room types and check-in/check-out dates.
 - **Floating Glass Pill Navbar:** A responsive navigation bar that floats beautifully over content on inner pages and becomes transparent over hero images.
 - **Mobile Quick-Reserve Bar:** A sticky, thumb-friendly booking widget that appears on mobile devices to drive conversions.
