@@ -284,11 +284,12 @@ const Home = () => {
             <h2 className="font-display text-4xl text-deep-emerald">The Agodi Grand Experience</h2>
           </SectionReveal>
           
-          <div className="flex overflow-x-auto lg:grid lg:grid-cols-4 gap-8 pb-8 lg:pb-0 hide-scrollbar">
+          {/* Desktop Grid View */}
+          <div className="hidden lg:grid lg:grid-cols-4 gap-8">
             {amenityIcons.map((amenity, index) => {
               const Icon = amenity.icon;
               return (
-                <SectionReveal key={index} delay={index * 0.05} className="min-w-[160px] flex flex-col items-center text-center">
+                <SectionReveal key={`desktop-${index}`} delay={index * 0.05} className="flex flex-col items-center text-center">
                   <div className="w-16 h-16 rounded-full bg-deep-emerald/5 flex items-center justify-center mb-4 text-deep-emerald transition-transform hover:scale-110 duration-300">
                     <Icon size={32} strokeWidth={1.5} />
                   </div>
@@ -296,6 +297,28 @@ const Home = () => {
                 </SectionReveal>
               );
             })}
+          </div>
+
+          {/* Mobile Auto-Scroll Marquee */}
+          <div className="flex lg:hidden overflow-hidden relative w-full -mx-6 px-6">
+            {/* We add -mx-6 and px-6 to let the marquee bleed to the edges of the screen but start padded */}
+            <motion.div 
+              className="flex gap-8 w-max"
+              animate={{ x: ["0%", "-50%"] }}
+              transition={{ ease: "linear", duration: 15, repeat: Infinity }}
+            >
+              {[...amenityIcons, ...amenityIcons].map((amenity, index) => {
+                const Icon = amenity.icon;
+                return (
+                  <div key={`mobile-${index}`} className="min-w-[160px] flex flex-col items-center text-center">
+                    <div className="w-16 h-16 rounded-full bg-deep-emerald/5 flex items-center justify-center mb-4 text-deep-emerald">
+                      <Icon size={32} strokeWidth={1.5} />
+                    </div>
+                    <p className="text-sm uppercase tracking-widest text-text-dark font-medium">{amenity.label}</p>
+                  </div>
+                );
+              })}
+            </motion.div>
           </div>
         </div>
       </section>
