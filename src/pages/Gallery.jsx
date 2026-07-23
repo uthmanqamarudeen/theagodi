@@ -91,9 +91,10 @@ const Gallery = () => {
                 onClick={() => openLightbox(idx)}
               >
                 <img 
+                  loading="lazy" decoding="async"
                   src={img.url}
                   alt={img.caption}
-                  loading="lazy"
+
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
@@ -145,6 +146,7 @@ const Gallery = () => {
                 onClick={(e) => e.stopPropagation()}
               >
                 <img 
+                  loading="lazy" decoding="async"
                   src={getHighResUrl(filteredImages[currentIndex].url)}
                   alt={filteredImages[currentIndex].caption}
                   className="max-w-full max-h-[80vh] object-contain shadow-2xl rounded-2xl"

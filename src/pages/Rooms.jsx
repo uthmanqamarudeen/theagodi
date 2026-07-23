@@ -72,7 +72,7 @@ const Rooms = () => {
                   >
                     {selectedRoom.gallery.map((img, idx) => (
                       <SwiperSlide key={idx}>
-                        <img src={img} alt={`${selectedRoom.name} - view ${idx + 1}`} className="w-full h-full object-cover" />
+                        <img loading="lazy" decoding="async" src={img} alt={`${selectedRoom.name} - view ${idx + 1}`} className="w-full h-full object-cover" />
                       </SwiperSlide>
                     ))}
                   </Swiper>

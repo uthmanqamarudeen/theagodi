@@ -53,6 +53,7 @@ const Facilities = () => {
               <SectionReveal className="w-full lg:w-1/2">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl">
                   <img 
+                    loading="lazy" decoding="async"
                     src={facility.image} 
                     alt={facility.title} 
                     className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"

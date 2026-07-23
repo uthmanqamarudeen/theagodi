@@ -129,6 +129,7 @@ const Home = () => {
           <SwiperSlide>
             <div className="relative h-full w-full bg-deep-emerald">
               <img 
+                loading="lazy" decoding="async"
                 src="/images/deluxe_main.png"
                 alt="Luxury Suite" 
                 className="absolute inset-0 h-full w-full object-cover"
@@ -154,6 +155,7 @@ const Home = () => {
           <SwiperSlide>
             <div className="relative h-full w-full bg-deep-emerald">
               <img 
+                loading="lazy" decoding="async"
                 src="/images/dining.png"
                 alt="Fine Dining" 
                 className="absolute inset-0 h-full w-full object-cover"
@@ -251,6 +253,7 @@ const Home = () => {
               <div className="group flex flex-col h-full bg-white shadow-lg hover:shadow-xl transition-shadow rounded-2xl overflow-hidden border-b-4 border-transparent hover:border-champagne-gold cursor-pointer" onClick={() => navigate('/rooms')}>
                 <div className="relative h-64 overflow-hidden">
                   <img 
+                    loading="lazy" decoding="async"
                     src={room.image}
                     alt={room.name} 
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
@@ -303,6 +306,7 @@ const Home = () => {
           <SectionReveal>
             <div className="relative aspect-[4/5] overflow-hidden rounded-3xl shadow-2xl">
               <img 
+                loading="lazy" decoding="async"
                 src="/images/fine_dining_food.png"
                 alt="Fine Dining" 
                 className="w-full h-full object-cover transition-transform duration-1000 hover:scale-105"

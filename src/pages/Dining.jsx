@@ -31,6 +31,7 @@ const Dining = () => {
           <SectionReveal className="w-full lg:w-1/2">
             <div className="relative aspect-square overflow-hidden rounded-3xl shadow-2xl">
               <img 
+                loading="lazy" decoding="async"
                 src="/images/fine_dining_food.png"
                 alt="The Pavilion Restaurant" 
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
@@ -72,6 +73,7 @@ const Dining = () => {
           <SectionReveal delay={0.2} className="w-full lg:w-1/2">
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-2xl">
               <img 
+                loading="lazy" decoding="async"
                 src="/images/rooftop_bar.png"
                 alt="Agodi Rooftop Bar" 
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
@@ -87,6 +89,7 @@ const Dining = () => {
           <SectionReveal className="w-full lg:w-1/2">
             <div className="relative aspect-square overflow-hidden rounded-3xl shadow-2xl">
               <img 
+                loading="lazy" decoding="async"
                 src="/images/private_dining.png"
                 alt="Private Dining Room" 
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
