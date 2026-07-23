@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  color: #1A1A1A;
+  background-color: #FAF7F2;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: '"Cormorant Garamond"', serif;
+}

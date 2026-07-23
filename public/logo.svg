@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8D3A2" />
+      <stop offset="50%" stop-color="#C19A6B" />
+      <stop offset="100%" stop-color="#9C7747" />
+    </linearGradient>
+  </defs>
+  <!-- Outer Crest (Diamond) -->
+  <path fill="url(#goldGradient)" d="M256 16 L496 256 L256 496 L16 256 L256 16 Z M256 72 L72 256 L256 440 L440 256 L256 72 Z" />
+  
+  <!-- Elegant Monogram A -->
+  <path fill="url(#goldGradient)" d="M256 140 L160 360 H200 L230 280 H282 L312 360 H352 L256 140 Z M256 200 L270 245 H242 Z" />
+  
+  <!-- Subtle accents -->
+  <circle cx="256" cy="110" r="12" fill="url(#goldGradient)" />
+</svg>
