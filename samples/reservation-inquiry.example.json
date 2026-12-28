@@ -1,0 +1,12 @@
+{
+  "guestName": "Adaeze Okonkwo",
+  "phone": "+234 805 000 0000",
+  "email": "guest@example.com",
+  "roomType": "deluxe-suite",
+  "checkIn": "2026-12-28",
+  "checkOut": "2026-12-31",
+  "guests": 2,
+  "estimatedTotalNgn": 225000,
+  "nights": 3,
+  "specialRequests": "Late check-in around 8:00 PM and garden-facing terrace if available."
+}
