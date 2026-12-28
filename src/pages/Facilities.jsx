@@ -4,33 +4,37 @@ import SectionReveal from '../components/SectionReveal';
 
 const facilities = [
   {
-    id: "pool",
-    title: "Outdoor Pool and Sundeck",
-    description: "Our 25-metre outdoor pool is surrounded by lush tropical landscaping and open-air sun loungers. Pool service is available from 7am to 8pm. Towels provided. Pool exclusively for hotel guests.",
-    image: "/images/pool.png",
-    layout: "left"
+    id: 'pool',
+    title: 'Outdoor Pool and Sundeck',
+    description:
+      'Our 25-metre outdoor pool is surrounded by lush tropical landscaping and open-air sun loungers. Pool service is available from 7am to 8pm. Towels provided. Pool exclusively for hotel guests.',
+    image: '/images/pool.png',
+    layout: 'left',
   },
   {
-    id: "spa",
-    title: "The Agodi Spa",
-    description: "A full-service sanctuary offering traditional Nigerian wellness therapies alongside contemporary spa treatments. Services include massage therapy, body wraps, facials, manicure and pedicure, and steam therapy. Open 9am to 8pm daily. Advance booking recommended.",
-    image: "/images/spa.png",
-    layout: "right"
+    id: 'spa',
+    title: 'The Agodi Spa',
+    description:
+      'A full-service sanctuary offering traditional Nigerian wellness therapies alongside contemporary spa treatments. Services include massage therapy, body wraps, facials, manicure and pedicure, and steam therapy. Open 9am to 8pm daily. Advance booking recommended.',
+    image: '/images/spa.png',
+    layout: 'right',
   },
   {
-    id: "fitness",
-    title: "Fitness Centre",
-    description: "A fully equipped 24-hour gym featuring cardio machines, free weights, resistance equipment, and a stretching zone. Personal training sessions available on request. Complimentary for all hotel guests.",
-    image: "/images/fitness_centre.png",
-    layout: "left"
+    id: 'fitness',
+    title: 'Fitness Centre',
+    description:
+      'A fully equipped 24-hour gym featuring cardio machines, free weights, resistance equipment, and a stretching zone. Personal training sessions available on request. Complimentary for all hotel guests.',
+    image: '/images/fitness_centre.png',
+    layout: 'left',
   },
   {
-    id: "conference",
-    title: "Conference and Events Centre",
-    description: "Three flexible conference rooms accommodating 10 to 150 delegates. Full AV equipment, high-speed WiFi, dedicated event coordinator, and customisable catering packages available. Contact our events team for proposals.",
-    image: "/images/conference.png",
-    layout: "right"
-  }
+    id: 'conference',
+    title: 'Conference and Events Centre',
+    description:
+      'Three flexible conference rooms accommodating 10 to 150 delegates. Full AV equipment, high-speed WiFi, dedicated event coordinator, and customisable catering packages available. Contact our events team for proposals.',
+    image: '/images/conference.png',
+    layout: 'right',
+  },
 ];
 
 const Facilities = () => {
@@ -45,29 +49,29 @@ const Facilities = () => {
         </SectionReveal>
 
         <div className="space-y-32">
-          {facilities.map((facility, idx) => (
-            <div 
-              key={facility.id} 
+          {facilities.map((facility) => (
+            <div
+              key={facility.id}
               className={`flex flex-col ${facility.layout === 'right' ? 'lg:flex-row-reverse' : 'lg:flex-row'} gap-12 lg:gap-20 items-center`}
             >
               <SectionReveal className="w-full lg:w-1/2">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl">
-                  <img 
-                    loading="lazy" decoding="async"
-                    src={facility.image} 
-                    alt={facility.title} 
-                    className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                  <img
                     loading="lazy"
+                    decoding="async"
+                    src={facility.image}
+                    alt={facility.title}
+                    className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                   />
                 </div>
               </SectionReveal>
-              
+
               <SectionReveal delay={0.2} className="w-full lg:w-1/2">
                 <h2 className="font-display text-4xl text-deep-emerald mb-6">{facility.title}</h2>
                 <p className="text-text-dark font-body text-lg leading-relaxed mb-8">
                   {facility.description}
                 </p>
-                <div className="w-16 h-1 bg-champagne-gold"></div>
+                <div className="w-16 h-1 bg-champagne-gold" />
               </SectionReveal>
             </div>
           ))}

@@ -1,11 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { MessageCircle } from 'lucide-react';
+import { buildWhatsAppReservationUrl } from '../utils/booking';
 
 const WhatsAppButton = () => {
   return (
     <motion.a
-      href="https://wa.me/2349053344572?text=Hello,%20I%20would%20like%20to%20make%20a%20reservation%20at%20The%20Agodi%20Grand%20Hotel."
+      href={buildWhatsAppReservationUrl(null)}
       target="_blank"
       rel="noopener noreferrer"
       initial={{ opacity: 0, scale: 0.8 }}

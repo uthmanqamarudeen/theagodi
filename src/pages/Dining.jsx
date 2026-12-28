@@ -62,7 +62,8 @@ const Dining = () => {
               <p className="text-warm-ivory/80 font-body text-lg leading-relaxed mb-8">
                 Open 5pm to midnight Sunday through Thursday, 5pm to 2am Friday and Saturday. Ibadan's most sophisticated rooftop venue offers artisan cocktails, premium spirits, and a wine selection curated by our sommelier. Live music every Friday from 8pm.
               </p>
-              <button 
+              <button
+                type="button"
                 onClick={() => navigate('/contact')}
                 className="border border-champagne-gold text-champagne-gold px-8 py-3 rounded-full text-sm tracking-widest uppercase hover:bg-champagne-gold hover:text-deep-emerald transition-colors shadow-sm"
               >
@@ -114,7 +115,8 @@ const Dining = () => {
       <section className="bg-champagne-gold py-16 px-6 text-center">
         <SectionReveal>
           <h2 className="font-display text-4xl text-deep-emerald mb-6">Make a Dining Reservation</h2>
-          <button 
+          <button
+            type="button"
             onClick={() => navigate('/contact')}
             className="bg-deep-emerald text-champagne-gold px-10 py-4 rounded-full shadow-md text-sm tracking-widest uppercase hover:bg-near-black transition-colors"
           >

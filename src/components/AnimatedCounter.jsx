@@ -1,17 +1,17 @@
 import React, { useEffect, useState, useRef } from 'react';
-import { motion, useInView, animate } from 'framer-motion';
+import { useInView, animate } from 'framer-motion';
 
-const AnimatedCounter = ({ target, suffix = "", duration = 2, className = "" }) => {
+const AnimatedCounter = ({ target, suffix = '', duration = 2, className = '' }) => {
   const [count, setCount] = useState(0);
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-10% 0px" });
+  const isInView = useInView(ref, { once: true, margin: '-10% 0px' });
 
   useEffect(() => {
     if (isInView) {
       const controls = animate(0, target, {
-        duration: duration,
+        duration,
         onUpdate: (value) => setCount(Math.round(value)),
-        ease: "easeOut",
+        ease: 'easeOut',
       });
       return controls.stop;
     }
@@ -19,7 +19,8 @@ const AnimatedCounter = ({ target, suffix = "", duration = 2, className = "" }) 
 
   return (
     <span ref={ref} className={className}>
-      {count}{suffix}
+      {count}
+      {suffix}
     </span>
   );
 };
