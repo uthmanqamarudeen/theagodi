@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+
+echo "Running pre-push verification (lint, security:check, test, build)..."
+npm run verify

@@ -1,8 +1,10 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "oxc"],
+  "plugins": ["eslint", "react", "oxc"],
   "rules": {
+    "no-unused-vars": ["error", { "varsIgnorePattern": "^React$" }],
     "react/rules-of-hooks": "error",
+    "react/jsx-no-duplicate-props": "error",
     "react/only-export-components": ["warn", { "allowConstantExport": true }]
   }
 }
